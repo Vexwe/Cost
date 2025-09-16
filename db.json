@@ -1,0 +1,50 @@
+{
+  "projects": [
+    {
+      "id": "6068",
+      "name": "Projeto Axios",
+      "budget": "10000",
+      "cost": 2000,
+      "services": [
+        {
+          "name": "Contratar desenvolvedor React",
+          "cost": "2000",
+          "description": "Recrutar novo membro para a equipe.",
+          "id": "2863f970-ed34-4edc-a8ba-2c4c6f1043a3"
+        }
+      ]
+    },
+    {
+      "id": "fdc7",
+      "name": "Projeto Acos",
+      "budget": "80000",
+      "cost": 3000,
+      "services": [
+        {
+          "name": "Comprar um Servidor",
+          "cost": "3000",
+          "description": "Servidor",
+          "id": "db34df2b-c07b-4243-831d-377b2784163d"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    }
+  ]
+}

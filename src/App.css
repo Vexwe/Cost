@@ -1,11 +1,15 @@
 *{
-  padding: 0;
-  margin: 0;
   box-sizing: 0;
   font-family: 'Open Sans', sans-serif;
+  margin: 0px;
+  padding: 0px;
 }
 
 html, body, #root{
   background-color:#efefef ;
   height: 100%;
+}
+
+.content {
+  flex: 1; /* Faz o conteúdo crescer e empurra o footer para baixo */
 }
